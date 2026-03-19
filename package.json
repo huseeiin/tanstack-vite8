@@ -1,0 +1,43 @@
+{
+  "name": "tanstack-solid-start-example-basic",
+  "private": true,
+  "sideEffects": false,
+  "type": "module",
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build && tsc --noEmit",
+    "preview": "vite preview",
+    "start": "node .output/server/index.mjs"
+  },
+  "dependencies": {
+    "@imagemagick/magick-wasm": "^0.0.39",
+    "@jimp/core": "^1.6.0",
+    "@jimp/plugin-resize": "^1.6.0",
+    "@jimp/wasm-avif": "^1.6.0",
+    "@jimp/wasm-jpeg": "^1.6.0",
+    "@jsquash/avif": "^2.1.1",
+    "@jsquash/jpeg": "^1.6.0",
+    "@tanstack/solid-router": "^1.167.5",
+    "@tanstack/solid-router-devtools": "^1.166.9",
+    "@tanstack/solid-start": "^1.166.18",
+    "eslint-plugin-perfectionist": "^5.7.0",
+    "globals": "^17.4.0",
+    "jimp": "^1.6.0",
+    "oxlint": "^1.56.0",
+    "oxlint-plugin-eslint": "^1.56.0",
+    "redaxios": "^0.5.1",
+    "solid-js": "^1.9.11",
+    "tailwind-merge": "^3.5.0",
+    "vite-plugin-node-polyfills": "^0.25.0",
+    "wasm-vips": "^0.0.16"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.2.2",
+    "@types/node": "^25.5.0",
+    "nitro": "3.0.260311-beta",
+    "tailwindcss": "^4.2.2",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.1",
+    "vite-plugin-solid": "^2.11.11"
+  }
+}
